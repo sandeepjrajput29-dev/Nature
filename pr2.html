@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nature Explorer</title>
+  <style>
+    /* ===== BASIC RESET ===== */
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    /* ===== BODY ===== */
+    body{
+      background-color:#f4f4f4;
+      color:#333;
+    }
+
+    /* ===== NAVBAR ===== */
+    nav{
+      background:#2c3e50;
+      padding:15px;
+      position:sticky; /* position concept */
+      top:0;
+    }
+    nav ul{
+      display:flex; /* flexbox */
+      justify-content:space-around;
+      list-style:none;
+    }
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+    }
+    nav ul li a:hover{
+      color:#f1c40f; /* hover effect */
+    }
+
+    /* ===== COMMON SECTION STYLE ===== */
+    section{
+      padding:40px;
+      min-height:100vh;
+    }
+
+    h1{
+      text-align:center;
+      margin-bottom:20px;
+    }
+
+    /* ===== HOME ===== */
+    .home{
+      background:linear-gradient(to right,#74ebd5,#acb6e5); /* gradient */
+      text-align:center;
+    }
+    .home p{
+      font-size:18px;
+    }
+
+    /* ===== ABOUT ===== */
+    .about{
+      background:white;
+    }
+    .about-box{
+      border:2px solid #ccc; /* border */
+      padding:20px;
+      width:60%;
+      margin:auto;
+      box-shadow:0 0 10px rgba(0,0,0,0.2); /* shadow */
+    }
+
+    /* ===== GALLERY ===== */
+    .gallery{
+      background:#ecf0f1;
+    }
+    .gallery-grid{
+      display:grid; /* grid concept */
+      grid-template-columns:repeat(3,1fr);
+      gap:15px;
+    }
+    .gallery-grid img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+      border-radius:15px;
+      box-shadow:0 8px 15px rgba(0,0,0,0.2);
+      animation:fadeIn 1.2s ease-in; /* animation */
+      transition:transform 0.3s;
+    }
+    .gallery-grid img:hover{
+      transform:scale(1.08);
+    }
+    .gallery-grid div:hover{
+      transform:scale(1.1); /* transform */
+    }
+
+    /* ===== CONTACT ===== */
+    .contact{
+      background:white;
+    }
+    form{
+      width:50%;
+      margin:auto;
+    }
+    input,textarea{
+      width:100%;
+      padding:10px;
+      margin:10px 0;
+      border:1px solid #ccc;
+    }
+    button{
+      background:#2c3e50;
+      color:white;
+      padding:10px;
+      border:none;
+      cursor:pointer;
+    }
+    button:hover{
+      background:#34495e;
+    }
+
+    /* ===== FOOTER ===== */
+    footer{
+      text-align:center;
+      padding:15px;
+      background:#2c3e50;
+      color:white;
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(20px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media(max-width:768px){
+      .gallery-grid{
+        grid-template-columns:repeat(1,1fr);
+      }
+      form,.about-box{
+        width:90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="home">
+    <h1>Welcome to Nature Explorer</h1>
+    <p>A simple website to understand all major CSS concepts easily.</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h1>About Us</h1>
+    <div class="about-box">
+      <p>This project demonstrates CSS concepts like colors, flexbox, grid, borders, shadows, transitions, transforms, media queries and more using a simple layout.</p>
+    </div>
+  </section>
+
+    <!-- GALLERY -->
+  <section id="gallery" class="gallery">
+    <h1>Gallery</h1>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Nature 1">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Nature 2">
+      <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e" alt="Nature 3">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Nature 4">
+      <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" alt="Nature 5">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Nature 6">
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h1>Contact Us</h1>
+    <form>
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      <button>Submit</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Nature Explorer | CSS Practice Project</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About_Page</title>
+    <style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background-color: #f4f8f4;
+}
+
+/* ===== NAVBAR ===== */
+.nav{
+    background: rgba(255,255,255,0.9);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav h1{
+    animation: demo 0.5s infinite;   
+}
+@keyframes demo {
+    to{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    form{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.logo h1{
+    color: #2f6b3f;
+}
+
+.menu a{
+    margin-left: 20px;
+    text-decoration: none;
+    color: #2f6b3f;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.menu a:hover{
+    background-color: #2f6b3f;
+    color: white;
+}
+
+.about-section{
+    padding: 60px 10%;
+}
+
+.about-section.light{
+    background-color: #d9deda;
+}
+
+.about-box{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    animation: fadeIn 1.5s ease;
+}
+
+.about-box.reverse{
+    flex-direction: row-reverse;
+}
+
+.about-box img{
+    width: 45%;
+    border-radius: 20px;
+}
+
+
+.about-box .text{
+    width: 55%;
+}
+
+.about-box h2{
+    color: #2f6b3f;
+    margin-bottom: 15px;
+    font-size: 32px;
+}
+
+.about-box p{
+    font-size: 17px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.about-box a{
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: white;
+    background-color: #2f6b3f;
+    padding: 10px 22px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.about-box a:hover{
+    background-color: #1f4d2c;
+}
+
+.hero-section{
+    height: 500px;
+    width: 100%;
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+    animation: fadeIn 2s ease;
+}
+
+.hero-section h1{
+    font-size: 60px;
+    letter-spacing: 3px;
+    animation: slideDown 1.5s ease;
+}
+
+.hero-section h4{
+    font-size: 22px;
+    margin-top: 10px;
+    color: #c8ffb0;
+    animation: slideUp 1.5s ease;
+}
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+@keyframes slideDown{
+    from{
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.footer{
+    background-color: #2f6b3f;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+</style>
+</head>
+<body>
+   
+    <nav>
+        <div class="nav">
+        <div class="logo">
+            <img src="logo1.jpg">
+            <h1>Verdant</h1>
+        </div>
+
+        <div class="menu">
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="Conatctus.html">Conatct</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="#">Crad</a>
+        </div> 
+    </nav>
+    <main>
+        <div class="hero-section">
+            <h1>Verdant</h1>
+            <h4 style="color: white">Welcome Tourist</h4>
+         </div>
+
+      <section class="about-section">
+    <div class="about-box">
+        <img src="download.jpg" alt="Nature View">
+        <div class="text">
+            <h2>Experience the Beauty of Nature</h2>
+            <p>
+                Verdant invites you to explore untouched landscapes, peaceful valleys,
+                and breathtaking views that reconnect you with nature.
+            </p>
+            <a href="https://www.nature.org/en-us/" target="_blank">Discover More →</a>
+        </div>
+    </div>
+</section>
+
+<section class="about-section light">
+    <div class="about-box reverse">
+        <img src="download (3).jpg" alt="Green Escape">
+        <div class="text">
+            <h2>Travel Green. Travel Mindfully.</h2>
+            <p>
+                We promote eco-friendly tourism that protects nature while creating
+                unforgettable travel experiences.
+            </p>
+        </div>
+    </div>
+</section>
+
+      
+
+    <div class="footer">
+        <i> Earth Valley, Green City</i></p>
+        <i> info@greenearth.com</i></p>
+        <i> +123 456 7890</i></p>
+    </div>
+</body>
+</html>
